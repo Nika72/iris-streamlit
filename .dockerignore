@@ -1,0 +1,16 @@
+# Don’t send virtualenv to Docker build context
+.venv/
+__pycache__/
+*.pyc
+
+# Git stuff
+.git/
+.gitignore
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
